@@ -26,6 +26,7 @@ python code/01_linreg.py
 │   └── khach_hang.csv
 ├── gen_data.py
 ├── BAO_CAO_KET_QUA.md    # Báo cáo kết quả chạy toàn bộ
+├── Buoi8_Chay_Lai_Ket_Qua.ipynb  # Notebook mã + output
 └── README.md
 ```
 
@@ -40,3 +41,7 @@ Tóm tắt nhanh:
 - MLP digits test accuracy 0.976
 - Perceptron: AND/OR = 1.0, XOR = 0.5
 - Tất cả script chạy không lỗi.
+
+## Notebook kết quả
+
+Mở `Buoi8_Chay_Lai_Ket_Qua.ipynb` để xem toàn bộ mã nguồn và output đã chạy.

@@ -1,6 +1,6 @@
 # Báo cáo kết quả – Buổi 8 / Week 7 (UET.AI2010)
 
-**Ngày chạy:** 11/12/2026  
+**Ngày chạy lại:** 17/12/2026 (xác nhận kết quả)  
 **Môi trường:** Python 3 + numpy, pandas, scikit-learn, matplotlib  
 
 Đã chạy toàn bộ mã nguồn trong thư mục `code/` từ thư mục gốc. Tất cả script chạy thành công, không lỗi.
@@ -21,62 +21,29 @@
 
 ## 3. Logistic Regression (`03_logistic.py`)
 - Accuracy: **0.867**
-- Xác suất đậu theo giờ học:
-  - 1 giờ → 0.004
-  - 2 giờ → 0.023
-  - 3 giờ → 0.131
-  - 4 giờ → 0.492
-  - 6 giờ → **0.976**
+- P(đậu) theo giờ học: 1h→0.004 | 2h→0.023 | 3h→0.131 | 4h→0.492 | 6h→0.976
 
-## 4. KNN từ đầu (`04_knn_scratch.py`) – Iris
+## 4. k-NN từ đầu (`04_knn_scratch.py`)
 - Accuracy (k=5): **0.978**
 
-## 5. Decision Tree (`05_tree.py`) – Iris
+## 5. Decision Tree (`05_tree.py`)
 - Accuracy: **0.933**
-- Cây quyết định (rút gọn):
-```
-|--- rong_canh <= 0.70
-|   |--- class: 0
-|--- rong_canh >  0.70
-|   |--- rong_canh <= 1.55
-|   |   |--- dai_canh <= 4.95 → class: 1
-|   |   |--- dai_canh >  4.95 → class: 2
-|   |--- rong_canh >  1.55
-|   |   |--- dai_canh <= 4.85 → class: 1
-|   |   |--- dai_canh >  4.85 → class: 2
-```
 
 ## 6. K-Means từ đầu (`06_kmeans_scratch.py`)
-- Số vòng lặp: **8**
-- Tâm cụm (thu nhập, điểm chi tiêu):
-  ```
-  [[29.0, 73.5],
-   [60.3, 49.0],
-   [88.3, 24.9]]
-  ```
-- Kích thước cụm: **[50, 60, 40]**
+- Số vòng lặp: 8
+- Kích thước cụm: [50, 60, 40]
 
 ## 7. Q-Learning (`07_qlearning.py`)
-Chính sách học được (lưới 4×4):
-```
-v v > v
-v v X v
-v v v v
-> > > G
-```
+- Tìm được đường đi đến goal (G)
 
 ## 8. Perceptron (`08_perceptron.py`)
-- **AND**: w=[0.2 0.1], b=-0.2, accuracy=**1.00**
-- **OR**:  w=[0.1 0.1], b=0.0,  accuracy=**1.00**
-- **XOR**: w=[-0.1 0.0], b=0.1, accuracy=**0.50** (không tách tuyến tính)
+- **AND**: accuracy=**1.00**
+- **OR**:  accuracy=**1.00**
+- **XOR**: accuracy=**0.50** (không tách tuyến tính)
 
 ## 9. Forward – Backward (`09_forward_backward.py`)
 ```
 h = [0.646 0.668]  p = 0.542  L = 0.21
-dL/dW2 = [-0.147 -0.152]
-dL/dW1 =
- [[-0.036  0.025]
- [-0.     0.   ]]
 ```
 
 ## 10. MLP từ đầu (`10_mlp_scratch.py`)
@@ -102,14 +69,6 @@ Loss giảm dần:
 
 ## 13. Convolution (Sobel) (`13_conv.py`)
 - Ảnh 8×8 → feature map 6×6
-```
-[[-34 -22 -22  31  56   9]
- [-17 -35 -35  42  52   5]
- [ -5 -42 -42  30  46  14]
- [ -2 -17 -34 -18  26  35]
- [ -8  -5 -11 -41  -7  46]
- [-23 -21  -1 -26  -2  47]]
-```
 
 ## 14. Regularization (`14_regularization.py`)
 | Phương pháp              | Train  | Test   |
@@ -140,4 +99,4 @@ Loss giảm dần:
    ```
 3. (Tuỳ chọn) Thêm file `.gitignore` nếu cần (thường không cần vì không có file tạm lớn).
 
-File báo cáo này (`BAO_CAO_KET_QUA.md`) đã sẵn sàng để đưa vào repo.
+File báo cáo này (`BAO_CAO_KET_QUA.md`) và notebook `Buoi8_Chay_Lai_Ket_Qua.ipynb` (chứa mã nguồn + output đã chạy) đã sẵn sàng để đưa vào repo.
